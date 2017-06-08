@@ -5,3 +5,7 @@ It is developed by [NCAS CMS](http://cms.nerc.ac.uk) - see [source on PyPI](http
 For installation and usage information, see the [README](https://github.com/cedadev/cf-checker/blob/master/README).
 
 There are also [online implementations](http://cfconventions.org/compliance-checker.html) of the checker. (These are suitable for occasional use, with small files. To check large volumes of data, you should install the checker on your own system.)
+
+## You can run the CF-Checker inside Python
+
+See notes on [calling the CF-Checker directly from Python](https://github.com/cedadev/cf-checker/wiki/CF-Checker-in-python).
